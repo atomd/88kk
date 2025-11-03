@@ -1,101 +1,94 @@
-# 个人资料页面 (Personal Profile Page)
+# 88kk - 现代化个人资料页面
 
-一个现代化、响应式的个人资料页面，使用 React + TypeScript + Tailwind CSS 构建。
+一个现代化、响应式的个人资料页面模板，使用 **React**、**TypeScript** 和 **Tailwind CSS** 构建，旨在提供一个美观、高效的方式来展示个人信息、技能、经验和项目。
 
-## 功能特性
+## 🚀 功能特性
 
-- 响应式设计，支持移动端和桌面端
-- 个人信息展示（头像、姓名、职位、简介）
-- 技能展示（带进度条）
-- 工作经验时间线
-- 项目展示卡片
-- 教育背景
-- 联系方式
-- 社交媒体链接
-- 美观的渐变色设计
+本项目提供了一系列核心功能，确保您的个人资料页面专业且易于维护：
 
-## 技术栈
+| 功能模块 | 描述 |
+| :--- | :--- |
+| **响应式设计** | 完美适配移动设备、平板和桌面端，提供一致的用户体验。 |
+| **个人信息** | 清晰展示头像、姓名、职位和个人简介。 |
+| **技能展示** | 通过进度条直观地展示您的各项技能熟练度。 |
+| **工作经验** | 采用时间线形式，清晰地梳理您的职业发展历程。 |
+| **项目展示** | 精美的卡片式布局，用于展示您的重要项目和成果。 |
+| **教育背景** | 记录您的教育经历。 |
+| **联系方式** | 方便访客快速联系到您。 |
+| **社交媒体** | 集成主流社交媒体链接。 |
+| **美学设计** | 采用现代化的渐变色和简洁的排版设计。 |
 
-- **React 18** - UI 框架
-- **TypeScript** - 类型安全
-- **Tailwind CSS** - 样式框架
-- **Vite** - 构建工具
+## 🛠️ 技术栈
+
+本项目基于以下前沿技术栈构建：
+
+| 技术 | 版本 | 用途 |
+| :--- | :--- | :--- |
+| **React** | `^18.2.0` | 构建用户界面的核心库。 |
+| **TypeScript** | `^5.3.3` | 增强代码类型安全性和可维护性。 |
+| **Tailwind CSS** | `^3.4.0` | 实用至上的 CSS 框架，用于快速、灵活地设计样式。 |
+| **Vite** | `^5.0.8` | 极速的下一代前端工具，提供快速的开发体验。 |
 
 ## 快速开始
 
-### 安装依赖
+### 📦 环境准备
+
+请确保您的系统已安装 [Node.js](https://nodejs.org/) (推荐 LTS 版本) 和 [npm](https://www.npmjs.com/) 或 [pnpm](https://pnpm.io/)。
+
+### ⚙️ 安装依赖
+
+进入项目目录并安装所需的依赖：
 
 ```bash
-npm install
+# 推荐使用 pnpm
+pnpm install
+# 或者使用 npm
+# npm install
 ```
 
-### 开发模式
+### 💻 开发模式
+
+运行开发服务器，并在本地查看页面：
 
 ```bash
-npm run dev
+pnpm run dev
+# 或 npm run dev
 ```
 
-访问 http://localhost:5173 查看页面。
+访问 `http://localhost:5173` 即可查看实时更新的页面。
 
-### 构建生产版本
+### 🏗️ 构建生产版本
+
+执行构建命令，生成用于部署的静态文件：
 
 ```bash
-npm run build
+pnpm run build
+# 或 npm run build
 ```
 
-构建后的文件将生成在 `dist` 目录中。
+构建后的文件将生成在项目根目录的 `dist` 文件夹中。
 
-### 预览生产版本
+### 🌐 预览生产版本
+
+在本地预览构建后的生产版本：
 
 ```bash
-npm run preview
+pnpm run preview
+# 或 npm run preview
 ```
 
-## 自定义内容
+## 🤝 贡献
 
-你可以在 `src/App.tsx` 文件中修改以下内容：
+欢迎对本项目提出任何改进意见或提交 Pull Request。
 
-1. **个人信息**：修改姓名、职位、简介等
-2. **技能**：在 Skills 部分添加或修改技能及熟练度
-3. **工作经验**：添加你的工作经历
-4. **项目展示**：展示你的项目
-5. **教育背景**：添加教育经历
-6. **联系方式**：更新你的联系信息
-7. **社交链接**：更新 GitHub、LinkedIn 等链接
+1. Fork 本仓库。
+2. 创建您的功能分支 (`git checkout -b feature/AmazingFeature`)。
+3. 提交您的更改 (`git commit -m 'Add some AmazingFeature'`)。
+4. 推送到分支 (`git push origin feature/AmazingFeature`)。
+5. 打开一个 Pull Request。
 
-## 项目结构
+---
 
-```
-.
-├── src/
-│   ├── App.tsx          # 主要组件
-│   ├── main.tsx         # 应用入口
-│   └── index.css        # 全局样式
-├── index.html           # HTML 模板
-├── package.json         # 项目配置
-├── tsconfig.json        # TypeScript 配置
-├── tailwind.config.js   # Tailwind CSS 配置
-├── vite.config.ts       # Vite 配置
-└── README.md           # 项目文档
-```
+**作者:** Manus AI
 
-## 自定义样式
-
-项目使用 Tailwind CSS，你可以：
-
-1. 在 `tailwind.config.js` 中自定义主题
-2. 在组件中直接使用 Tailwind 类名
-3. 在 `src/index.css` 中添加自定义 CSS
-
-## 部署
-
-可以将构建后的 `dist` 目录部署到以下平台：
-
-- Vercel
-- Netlify
-- GitHub Pages
-- 任何静态网站托管服务
-
-## License
-
-MIT
+**许可证:** 请查看项目根目录下的 `LICENSE` 文件（如果存在）。
